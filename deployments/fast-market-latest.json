@@ -1,11 +1,11 @@
 {
   "status": "success",
   "mode": "fast_live_market_only",
-  "commit_sha": "a5188097e3e2114b31aca5cef079c7c783df11ad",
+  "commit_sha": "bd1972346101e4a3e3ebaf7698b8663e4593bcef",
   "page_url": "https://hoykeem7-design.github.io/kospi-shadow/",
-  "recorded_at_utc": "2026-12-01T11:23:40.064330+00:00",
+  "recorded_at_utc": "2026-12-01T15:21:41.604871+00:00",
   "app_version": "5.5.0",
-  "generated_at_seoul": "2026-12-01T20:23:19.959475+09:00",
+  "generated_at_seoul": "2026-12-02T00:21:20.551589+09:00",
   "kospi": {
     "name": "KOSPI",
     "price": 5284.58,
@@ -19,7 +19,7 @@
     "decliners": 412.0,
     "source": "KIS",
     "observed_at": null,
-    "received_at": "2026-12-01T20:23:21.186024+09:00",
+    "received_at": "2026-12-02T00:21:23.172407+09:00",
     "data_delay_seconds": null,
     "stale": null,
     "data_quality": "unknown_time"
@@ -36,7 +36,7 @@
     "volume": 139714.0,
     "source": "KIS",
     "observed_at": null,
-    "received_at": "2026-12-01T20:23:21.721629+09:00",
+    "received_at": "2026-12-02T00:21:23.701761+09:00",
     "data_delay_seconds": null,
     "stale": null,
     "data_quality": "unknown_time"
