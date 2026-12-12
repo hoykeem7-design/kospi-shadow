@@ -1,15 +1,17 @@
 {
   "status": "success",
-  "commit_sha": "2d914c7e096c669304ade576590a925cdaeac4c5",
+  "commit_sha": "e77637d9aa06a1e48d829ff2be9d260f47983ec0",
   "page_url": "https://hoykeem7-design.github.io/kospi-shadow/",
-  "recorded_at_utc": "2026-12-11T11:43:54.753163+00:00",
+  "recorded_at_utc": "2026-12-12T04:04:55.268177+00:00",
   "app_version": "5.5.0",
-  "generated_at_seoul": "2026-12-11T20:43:22.581099+09:00",
+  "generated_at_seoul": "2026-12-12T13:04:20.699177+09:00",
   "data_quality": {
-    "target_provider": "krx_official_open_api_plus_kis_provisional",
+    "target_provider": "yahoo_unofficial_fallback",
     "target_official": false,
-    "latest_source": "kis_provisional",
+    "latest_source": "yahoo_unofficial_fallback",
     "target_date_max": "2026-12-11",
-    "warnings": []
+    "warnings": [
+      "KRX: GET failed after 4 attempts: https://data-dbg.krx.co.kr/svc/apis/idx/kospi_dd_trd: HTTPSConnectionPool(host='data-dbg.krx.co.kr', port=443): Read timed out. (read timeout=30)"
+    ]
   }
 }
