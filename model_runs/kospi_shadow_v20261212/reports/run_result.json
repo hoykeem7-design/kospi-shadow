@@ -1,0 +1,34 @@
+[pipeline] mode=full: collect data and perform walk-forward validation
+[data] KRX incremental scan: 4420 business dates from 2010-01-04 to 2026-12-11 (recent recheck=5)
+[data] Yahoo batch: 5 factors from 2010-01-04
+[data] FRED us10y/DGS10
+[data] FRED us2y/DGS2
+[data] collection complete in 129.643s; factors=['nasdaq', 'sox', 'sp500', 'us10y', 'us2y', 'usdk_rw', 'vix']
+[pipeline] feature table rows=4165 cols=57 in 0.1s
+[validation] walk-forward 1/59; test=504:567; model=logistic_C0.1; alpha=0.00; elapsed=1.0s
+[validation] walk-forward 10/59; test=1071:1134; model=histgb_leaves7; alpha=0.25; elapsed=12.0s
+[validation] walk-forward 20/59; test=1701:1764; model=histgb_leaves7; alpha=0.25; elapsed=27.1s
+[validation] walk-forward 30/59; test=2331:2394; model=histgb_leaves7; alpha=0.50; elapsed=43.6s
+[validation] walk-forward 40/59; test=2961:3024; model=logistic_C0.1; alpha=0.25; elapsed=61.1s
+[validation] walk-forward 50/59; test=3591:3654; model=histgb_leaves7; alpha=0.25; elapsed=79.3s
+[validation] walk-forward 59/59; test=4158:4165; model=histgb_leaves7; alpha=0.25; elapsed=96.4s
+[validation] final model=histgb_leaves7; alpha=0.25; total=98.5s
+[pipeline] full run complete in 231.094s; status=RESTRICTED_SHADOW
+{
+  "run_mode": "full",
+  "status": "RESTRICTED_SHADOW",
+  "signal_enabled": false,
+  "brier": 0.24889565750693954,
+  "baseline_brier": 0.24979483656936333,
+  "oos_n": 3661,
+  "candidate_target_date": "2026-12-14",
+  "probability_intraday_up": 0.46436309392273556,
+  "research_direction": "FLAT",
+  "timing_valid": false,
+  "actionable": false,
+  "runtime_seconds": {
+    "features": 0.104,
+    "validation_and_fit": 98.46,
+    "total": 231.094
+  }
+}
