@@ -1,14 +1,14 @@
 {
   "status": "success",
-  "commit_sha": "217c6f70c455b10a73e477e84691a06d316b32c7",
+  "commit_sha": "e12a9eec87bed84fbf32df7fa052e96fc6a6fd1a",
   "page_url": "https://hoykeem7-design.github.io/kospi-shadow/",
-  "recorded_at_utc": "2026-12-16T20:13:42.400572+00:00",
+  "recorded_at_utc": "2026-12-17T02:42:45.908982+00:00",
   "app_version": "5.5.0",
-  "generated_at_seoul": "2026-12-17T05:13:06.567865+09:00",
+  "generated_at_seoul": "2026-12-17T11:42:11.822160+09:00",
   "data_quality": {
-    "target_provider": "krx_official_open_api_plus_kis_provisional",
-    "target_official": false,
-    "latest_source": "kis_provisional",
+    "target_provider": "krx_official_open_api",
+    "target_official": true,
+    "latest_source": "krx_official_open_api",
     "target_date_max": "2026-12-16",
     "warnings": []
   }
