@@ -1,0 +1,67 @@
+{
+  "collected_at_utc": "2026-12-18T14:56:58.016411+00:00",
+  "collection_seconds": 1843.283,
+  "target_provider": "krx_official_open_api",
+  "target_base_provider": "krx_official_open_api",
+  "target_official": true,
+  "target_latest_source": "krx_official_open_api",
+  "target_provisional_dates": [],
+  "target_rows": 4175,
+  "target_date_min": "2010-01-04",
+  "target_date_max": "2026-12-17",
+  "target_sha256": "757f404445f8f9e49fd06109bba99088889531068c3393f9dc7732c0a399b270",
+  "factor_names": [
+    "nasdaq",
+    "sox",
+    "sp500",
+    "us10y",
+    "us2y",
+    "usdk_rw",
+    "vix"
+  ],
+  "collection_warnings": [],
+  "artifact_files": {
+    "models/challenger_model.joblib": {
+      "sha256": "63384de6307b55f9e8bc6ce99cb8a342c77b8f99bbdebbe1914c8ad43ab4e917",
+      "bytes": 7534
+    },
+    "processed/feature_columns.json": {
+      "sha256": "5204c04fd6c1da6258599d621cb53a1597719736cce572e786c1eef3b9c6be0b",
+      "bytes": 1024
+    },
+    "processed/model_dataset_tail400.csv": {
+      "sha256": "4dea87e8455c80da65717b10812704f5f7a2c7765c4ab8e3f4c554b9d89eb9c5",
+      "bytes": 434728
+    },
+    "raw/source_manifest.json": {
+      "sha256": "3d6f709ce20303b7c7f9ad8cee66110b1b573f514b5dc0ed62d17f4142f6eb3c",
+      "bytes": 625
+    },
+    "reports/latest_prediction.json": {
+      "sha256": "ee79c9a7713013d76a797e9f9496f65960ace5d84eee3524f7b468b9b5f7beb9",
+      "bytes": 3113
+    },
+    "reports/metrics.json": {
+      "sha256": "750d4eae30ebd13a58796882408d4a09152f7302f03534388b791d79c06270cd",
+      "bytes": 6667
+    },
+    "reports/model_card.md": {
+      "sha256": "c6008357e3b5821958f14f6b202cafe24b2b562d591c4d092122e38f8f106ed4",
+      "bytes": 1086
+    },
+    "reports/oos_predictions.csv": {
+      "sha256": "5f1fee8e2017e4d3959bca1195fc1d4358a5af644ce190047689e3f16092d6b9",
+      "bytes": 489389
+    },
+    "reports/run_result.json": {
+      "sha256": "378f7a64673fa2c397e76b53d2b7da3170ecca8cc41d7ff4d70742a87fbe102a",
+      "bytes": 3064
+    },
+    "requirements.txt": {
+      "sha256": "79b587daa6d84ff9062e4d7f073269ae0f6c4843406345be5e6b409e6a21128a",
+      "bytes": 19
+    }
+  },
+  "weekly_full_retrain": true,
+  "model_dataset_note": "Pipeline currently persists the latest 400 feature rows only; full feature table is not exported by current code."
+}
