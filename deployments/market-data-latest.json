@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "commit_sha": "5d9b37ce1b0de1a4b1642e132d6f0617da9a1fc0",
+  "commit_sha": "fd4c5742f85db048ca91ddb53e63ce7111aefd61",
   "page_url": "https://hoykeem7-design.github.io/kospi-shadow/",
-  "recorded_at_utc": "2026-12-23T17:55:24.312745+00:00",
+  "recorded_at_utc": "2026-12-24T02:59:59.605851+00:00",
   "app_version": "5.5.0",
-  "generated_at_seoul": "2026-12-24T02:50:39.820045+09:00",
+  "generated_at_seoul": "2026-12-24T11:55:15.132936+09:00",
   "data_quality": {
     "target_provider": "krx_official_open_api",
     "target_official": true,
     "latest_source": "krx_official_open_api",
-    "target_date_max": "2026-12-22",
+    "target_date_max": "2026-12-23",
     "warnings": [
-      "KIS provisional fallback: POST failed after 4 attempts: https://openapi.koreainvestment.com:9443/oauth2/tokenP: HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapi.koreainvestment.com', port=9443) at 0x7f0307fba870>, 'Connection to openapi.koreainvestment.com timed out. (connect timeout=30)'))",
-      "KIS token: POST failed after 4 attempts: https://openapi.koreainvestment.com:9443/oauth2/tokenP: HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapi.koreainvestment.com', port=9443) at 0x7f0307fae2d0>, 'Connection to openapi.koreainvestment.com timed out. (connect timeout=30)'))"
+      "KIS provisional fallback: POST failed after 4 attempts: https://openapi.koreainvestment.com:9443/oauth2/tokenP: HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapi.koreainvestment.com', port=9443) at 0x7f57ef0e3cb0>, 'Connection to openapi.koreainvestment.com timed out. (connect timeout=30)'))",
+      "KIS token: POST failed after 4 attempts: https://openapi.koreainvestment.com:9443/oauth2/tokenP: HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapi.koreainvestment.com', port=9443) at 0x7f57ef0d5400>, 'Connection to openapi.koreainvestment.com timed out. (connect timeout=30)'))"
     ]
   }
 }
