@@ -1,0 +1,79 @@
+[pipeline] mode=full: collect data and perform walk-forward validation
+[data] KRX incremental scan: 4430 business dates from 2010-01-04 to 2026-12-25 (recent recheck=5)
+[data] KRX progress: 100/4430
+[data] KRX progress: 200/4430
+[data] KRX progress: 300/4430
+[data] KRX progress: 400/4430
+[data] KRX progress: 500/4430
+[data] KRX progress: 600/4430
+[data] KRX progress: 700/4430
+[data] KRX progress: 800/4430
+[data] KRX progress: 900/4430
+[data] KRX progress: 1000/4430
+[data] KRX progress: 1100/4430
+[data] KRX progress: 1200/4430
+[data] KRX progress: 1300/4430
+[data] KRX progress: 1400/4430
+[data] KRX progress: 1500/4430
+[data] KRX progress: 1600/4430
+[data] KRX progress: 1700/4430
+[data] KRX progress: 1800/4430
+[data] KRX progress: 1900/4430
+[data] KRX progress: 2000/4430
+[data] KRX progress: 2100/4430
+[data] KRX progress: 2200/4430
+[data] KRX progress: 2300/4430
+[data] KRX progress: 2400/4430
+[data] KRX progress: 2500/4430
+[data] KRX progress: 2600/4430
+[data] KRX progress: 2700/4430
+[data] KRX progress: 2800/4430
+[data] KRX progress: 2900/4430
+[data] KRX progress: 3000/4430
+[data] KRX progress: 3100/4430
+[data] KRX progress: 3200/4430
+[data] KRX progress: 3300/4430
+[data] KRX progress: 3400/4430
+[data] KRX progress: 3500/4430
+[data] KRX progress: 3600/4430
+[data] KRX progress: 3700/4430
+[data] KRX progress: 3800/4430
+[data] KRX progress: 3900/4430
+[data] KRX progress: 4000/4430
+[data] KRX progress: 4100/4430
+[data] KRX progress: 4200/4430
+[data] KRX progress: 4300/4430
+[data] KRX progress: 4400/4430
+[data] KRX progress: 4430/4430
+[data] Yahoo batch: 5 factors from 2010-01-04
+[data] FRED us10y/DGS10
+[data] FRED us2y/DGS2
+[data] collection complete in 1988.517s; factors=['nasdaq', 'sox', 'sp500', 'us10y', 'us2y', 'usdk_rw', 'vix']
+[pipeline] feature table rows=4179 cols=57 in 0.1s
+[validation] walk-forward 1/59; test=504:567; model=logistic_C0.1; alpha=0.00; elapsed=0.5s
+[validation] walk-forward 10/59; test=1071:1134; model=logistic_C0.1; alpha=0.00; elapsed=6.8s
+[validation] walk-forward 20/59; test=1701:1764; model=histgb_leaves7; alpha=0.25; elapsed=16.3s
+[validation] walk-forward 30/59; test=2331:2394; model=histgb_leaves7; alpha=0.25; elapsed=27.3s
+[validation] walk-forward 40/59; test=2961:3024; model=logistic_C0.1; alpha=0.25; elapsed=39.3s
+[validation] walk-forward 50/59; test=3591:3654; model=histgb_leaves7; alpha=0.25; elapsed=51.8s
+[validation] walk-forward 59/59; test=4158:4179; model=histgb_leaves7; alpha=0.50; elapsed=63.7s
+[validation] final model=histgb_leaves7; alpha=0.50; total=65.1s
+[pipeline] full run complete in 2055.193s; status=RESTRICTED_SHADOW
+{
+  "run_mode": "full",
+  "status": "RESTRICTED_SHADOW",
+  "signal_enabled": false,
+  "brier": 0.24906080718660473,
+  "baseline_brier": 0.24980006521723874,
+  "oos_n": 3675,
+  "candidate_target_date": "2026-12-28",
+  "probability_intraday_up": 0.4226914352978087,
+  "research_direction": "SHORT",
+  "timing_valid": false,
+  "actionable": false,
+  "runtime_seconds": {
+    "features": 0.062,
+    "validation_and_fit": 65.072,
+    "total": 2055.193
+  }
+}
