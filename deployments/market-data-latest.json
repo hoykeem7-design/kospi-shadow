@@ -1,15 +1,17 @@
 {
   "status": "success",
-  "commit_sha": "d197058223dcc39dae5c7b278e54fdb4de73c66e",
+  "commit_sha": "f6b65e0227c2138cae4b894ab4c6ff35995e92fb",
   "page_url": "https://hoykeem7-design.github.io/kospi-shadow/",
-  "recorded_at_utc": "2026-12-28T21:26:43.144278+00:00",
+  "recorded_at_utc": "2026-12-29T04:22:06.338758+00:00",
   "app_version": "5.5.0",
-  "generated_at_seoul": "2026-12-29T06:26:12.126888+09:00",
+  "generated_at_seoul": "2026-12-29T13:21:27.614751+09:00",
   "data_quality": {
-    "target_provider": "krx_official_open_api_plus_kis_provisional",
-    "target_official": false,
-    "latest_source": "kis_provisional",
+    "target_provider": "krx_official_open_api",
+    "target_official": true,
+    "latest_source": "krx_official_open_api",
     "target_date_max": "2026-12-28",
-    "warnings": []
+    "warnings": [
+      "News feed: GET failed after 2 attempts: https://news.google.com/rss/search?q=%EC%BD%94%EC%8A%A4%ED%94%BC+OR+%EC%A6%9D%EC%8B%9C+OR+%ED%99%98%EC%9C%A8+OR+%EA%B8%88%EB%A6%AC+OR+%EB%B0%98%EB%8F%84%EC%B2%B4&hl=ko&gl=KR&ceid=KR:ko: transient HTTP 429"
+    ]
   }
 }
