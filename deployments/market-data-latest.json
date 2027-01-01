@@ -1,18 +1,15 @@
 {
   "status": "success",
-  "commit_sha": "666dbdfc43567fd1f3091cadd685bce4891394ae",
+  "commit_sha": "9866c4f4c2fa2150ce358744fdcc46d293b720c7",
   "page_url": "https://hoykeem7-design.github.io/kospi-shadow/",
-  "recorded_at_utc": "2027-01-01T03:10:15.484141+00:00",
+  "recorded_at_utc": "2027-01-01T18:48:10.920169+00:00",
   "app_version": "5.5.0",
-  "generated_at_seoul": "2027-01-01T12:05:31.349274+09:00",
+  "generated_at_seoul": "2027-01-02T03:47:33.454343+09:00",
   "data_quality": {
     "target_provider": "krx_official_open_api",
     "target_official": true,
     "latest_source": "krx_official_open_api",
     "target_date_max": "2026-12-30",
-    "warnings": [
-      "KIS provisional fallback: POST failed after 4 attempts: https://openapi.koreainvestment.com:9443/oauth2/tokenP: HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapi.koreainvestment.com', port=9443) at 0x7ff678fa2990>, 'Connection to openapi.koreainvestment.com timed out. (connect timeout=30)'))",
-      "KIS token: POST failed after 4 attempts: https://openapi.koreainvestment.com:9443/oauth2/tokenP: HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapi.koreainvestment.com', port=9443) at 0x7ff677dc4e90>, 'Connection to openapi.koreainvestment.com timed out. (connect timeout=30)'))"
-    ]
+    "warnings": []
   }
 }
